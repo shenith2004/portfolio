@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vihanga Shenith Kasthuriarachchi - Portfolio</title>
+    <meta name="description" content="Portfolio of Vihanga Shenith Kasthuriarachchi, Junior Network Engineer and Cybersecurity Specialist.">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="cyber-grid"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="glitch" data-text="VSK_Sys">VSK_Sys</span><span class="cursor">_</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Technical Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="fullscreen-section">
+            <div class="hero-content">
+                <div class="terminal-header">
+                    <div class="circles">
+                        <span class="circle red"></span>
+                        <span class="circle yellow"></span>
+                        <span class="circle green"></span>
+                    </div>
+                    <div class="title">terminal - bash - 80x24</div>
+                </div>
+                <div class="terminal-body">
+                    <p class="prompt"><span class="user">vsk@localhost</span>:<span class="path">~</span>$ whoami</p>
+                    <h1 class="hero-name">Vihanga Shenith Kasthuriarachchi</h1>
+                    <h2 class="hero-title">Junior Network Engineer | Cybersecurity Specialist</h2>
+                    
+                    <p class="prompt mt-4"><span class="user">vsk@localhost</span>:<span class="path">~</span>$ cat mission.txt</p>
+                    <h3 class="hero-headline">"Securing Infrastructure through Automation & Design."</h3>
+                </div>
+                
+                <div id="about" class="bio-card mt-8">
+                    <div class="card-edge"></div>
+                    <p>A technical professional pursuing a BSc (Hons) in Computing at NIBM. Specialized in building simulated enterprise networks and developing automated security tools using Python.</p>
+                </div>
+                
+                <a href="#skills" class="scroll-down">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Technical Expertise Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> Technical Expertise <span class="bracket">]</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Networking</h3>
+                    <ul class="skill-list">
+                        <li>Cisco Systems (CCNA)</li>
+                        <li>VLAN Management</li>
+                        <li>Access Control Lists (ACLs)</li>
+                        <li>Routing & Switching</li>
+                    </ul>
+                    <div class="tech-bar"><div class="fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Cybersecurity</h3>
+                    <ul class="skill-list">
+                        <li>Vulnerability Research</li>
+                        <li>Network Monitoring (Wireshark)</li>
+                        <li>pfSense Firewalls</li>
+                        <li>Kali Linux Troubleshooting</li>
+                    </ul>
+                    <div class="tech-bar"><div class="fill" style="width: 85%;"></div></div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fas fa-terminal"></i></div>
+                    <h3>Systems & Automation</h3>
+                    <ul class="skill-list">
+                        <li>Red Hat Linux System Administration</li>
+                        <li>Python Web Crawling</li>
+                        <li>Automated Vulnerability Scanning</li>
+                        <li>Bash Scripting</li>
+                    </ul>
+                    <div class="tech-bar"><div class="fill" style="width: 80%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> Featured Projects <span class="bracket">]</span></h2>
+            <div class="project-container">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-status">
+                            <span class="status-dot blink"></span> Under Development
+                        </div>
+                        <h3>Automated Vulnerability & Remediation Scanner</h3>
+                        <p class="project-desc">Developing a multi-threaded Python-based tool that identifies system vulnerabilities and provides actionable solutions.</p>
+                        <div class="project-meta">
+                            <span class="meta-label">Status:</span> Prototype phase focusing on high-performance scanning and remediation logic.
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Multi-threading</span>
+                            <span class="tag">Cybersecurity</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <div class="project-status completed">
+                            <span class="status-dot"></span> Completed
+                        </div>
+                        <h3>Simulated Enterprise Network Architecture</h3>
+                        <p class="project-desc">Designed an enterprise-level network featuring multi-departmental VLAN segregation and security via ACLs.</p>
+                        <div class="project-meta">
+                            <span class="meta-label">Verification:</span> Monitored traffic flow and security integrity using Wireshark.
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag">Cisco (CCNA)</span>
+                            <span class="tag">VLAN</span>
+                            <span class="tag">ACLs</span>
+                            <span class="tag">Wireshark</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Leadership Section -->
+        <section id="experience" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> Experience & Leadership <span class="bracket">]</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Leadership</div>
+                        <h3>IT Director</h3>
+                        <h4>Leo Club of Negombo Catamaran</h4>
+                        <p>Managed digital operations and spearheaded digital transformation initiatives for community-focused projects, enhancing club outreach and operational efficiency.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Teamwork</div>
+                        <h3>Collaborative Teamwork (Music)</h3>
+                        <h4>Professional Music Group</h4>
+                        <p>Bassist and vocalist, demonstrating disciplined practice, teamwork, and the ability to perform flawlessly under pressure.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="section">
+            <h2 class="section-title"><span class="bracket">[</span> Education & Certifications <span class="bracket">]</span></h2>
+            <div class="bento-grid">
+                <div class="bento-item span-2">
+                    <div class="bento-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>BSc (Hons) in Computing</h3>
+                    <p class="org">National Institute of Business Management (NIBM)</p>
+                    <div class="bento-deco"></div>
+                </div>
+                
+                <div class="bento-item">
+                    <div class="bento-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Cisco Certification: CCNA</h3>
+                    <p class="org">Introduction to Networks (ITN) and PTSA</p>
+                    <div class="highlight">Scored above 80%</div>
+                </div>
+
+                <div class="bento-item">
+                    <div class="bento-icon"><i class="fab fa-linux"></i></div>
+                    <h3>Linux Certification</h3>
+                    <p class="org">Certified Red Hat System Administration</p>
+                </div>
+
+                <div class="bento-item span-2">
+                    <div class="bento-icon"><i class="fas fa-code"></i></div>
+                    <h3>Trainee Full Stack Developer</h3>
+                    <p class="org">University of Moratuwa</p>
+                    <div class="bento-deco"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer & Contact -->
+    <footer id="contact">
+        <div class="footer-content">
+            <h2>System.out.println("Let's connect");</h2>
+            <p class="cta-text">"Let’s connect to build more secure networks."</p>
+            
+            <div class="social-links">
+                <a href="#" class="social-btn" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="#" class="social-btn" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="mailto:contact@example.com" class="social-btn" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vihanga Shenith Kasthuriarachchi. All systems operational.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
